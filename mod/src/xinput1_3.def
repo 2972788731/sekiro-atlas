@@ -1,0 +1,17 @@
+LIBRARY xinput1_3
+EXPORTS
+    ; 与系统自带 C:\Windows\System32\xinput1_3.dll 的导出序号严格一致
+    ; （sekiro.exe 的导入表是按序号 2、3 引用 XInputGetState / XInputSetState 的）
+    DllMain @1 PRIVATE
+    XInputGetState @2
+    XInputSetState @3
+    XInputGetCapabilities @4
+    XInputEnable @5
+    XInputGetDSoundAudioDeviceGuids @6
+    XInputGetBatteryInformation @7
+    XInputGetKeystroke @8
+    XInputGetStateEx @100 NONAME
+    XInputWaitForGuideButton @101 NONAME
+    XInputCancelGuideButton @102 NONAME
+    XInputPowerOffController @103 NONAME
+    XInputGetBaseBusInformation @104 NONAME
